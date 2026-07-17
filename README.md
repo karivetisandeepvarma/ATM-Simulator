@@ -267,7 +267,7 @@ login
 
 | Login | ATM |
 |-------|------|
-| ![](assets/login.png) | ![](assets/menu.png) |
+| ![](icons/a.png) | ![](assets/menu.png) |
 
 | Deposit | Withdraw |
 |---------|-----------|
@@ -301,10 +301,6 @@ Java Developer | SQL | JDBC | Swing | MySQL | Manual Testing
 GitHub
 
 https://github.com/karivetisandeepvarma
-
-LinkedIn
-
-(Add your LinkedIn Profile)
 
 ---
 
